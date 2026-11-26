@@ -155,11 +155,11 @@
             "id": 9043124,
             "language": "Python",
             "license": "BSD-3-Clause",
-            "last_commit": "2026-11-25T18:17:03Z",
-            "open_issues": 377,
+            "last_commit": "2026-11-26T20:51:05Z",
+            "open_issues": 378,
             "owner": "GafferHQ",
             "repo": "gaffer",
-            "stars": 1116,
+            "stars": 1117,
             "topics": []
           },
           "first_seen": "2026-08-28T23:31:25.293Z"
@@ -176,8 +176,8 @@
             "id": 198889624,
             "language": "Wolfram Language",
             "license": null,
-            "last_commit": "2026-11-25T22:13:59Z",
-            "open_issues": 353,
+            "last_commit": "2026-11-26T20:20:09Z",
+            "open_issues": 355,
             "owner": "Autodesk",
             "repo": "maya-usd",
             "stars": 919,
@@ -559,11 +559,11 @@
             "id": 58168143,
             "language": "C++",
             "license": "NOASSERTION",
-            "last_commit": "2026-11-23T21:45:27Z",
-            "open_issues": 1009,
+            "last_commit": "2026-11-25T23:09:50Z",
+            "open_issues": 1007,
             "owner": "PixarAnimationStudios",
             "repo": "OpenUSD",
-            "stars": 7675,
+            "stars": 7679,
             "topics": []
           },
           "first_seen": "2026-08-28T23:31:25.293Z"
@@ -923,7 +923,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-25T23:01:45.775Z",
+    "last_updated": "2026-11-26T22:55:37.472Z",
     "original_repository_info": {
       "archived": false,
       "description": "A curated list of USD projects and resources",
