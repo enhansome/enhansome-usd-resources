@@ -563,7 +563,7 @@
             "open_issues": 1007,
             "owner": "PixarAnimationStudios",
             "repo": "OpenUSD",
-            "stars": 7683,
+            "stars": 7681,
             "topics": []
           },
           "first_seen": "2026-08-28T23:31:25.293Z"
@@ -923,7 +923,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-28T21:40:20.464Z",
+    "last_updated": "2026-11-29T21:40:18.933Z",
     "original_repository_info": {
       "archived": false,
       "description": "A curated list of USD projects and resources",
